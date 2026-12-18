@@ -115,3 +115,21 @@ CodeZero (Frigga Labs VS Code extension) was used as an AI-assisted development 
 CodeZero helped me understand the project architecture, review existing implementation, identify possible improvements, and prepare testing scenarios.
 
 The four activities were analysis and review tasks. CodeZero did not directly modify project files during these activities.
+## Application Screenshots
+
+### Expense Tracker Dashboard
+
+![Campus Expense Tracker Dashboard](client/dashboard.png/Screenshot%202026-12-18%20193901.png)
+
+### Expense Tracker Application
+
+![Campus Expense Tracker](client/dashboard.png/Screenshot%202026-12-18%20193920.png)
+
+## Known Limitations and Future Improvements
+
+- Expense listing does not currently include pagination.
+- More comprehensive date validation can be added.
+- Invalid MongoDB ObjectId handling can be improved.
+- Loading indicators and success notifications can improve the user experience.
+- Automated backend and frontend tests can be added in future versions.
+
