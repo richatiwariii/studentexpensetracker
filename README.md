@@ -75,3 +75,43 @@ AI assistance was used during development for code understanding and troubleshoo
 - Monthly summaries
 - Expense charts
 - User authentication
+## AI-Assisted Development Using CodeZero
+
+CodeZero (Frigga Labs VS Code extension) was used as an AI-assisted development and code review tool during this project.
+
+### Activities Performed
+
+**1. Project Structure and Architecture Review**
+- Analyzed the project folder structure.
+- Understood the roles of React, Express, and MongoDB.
+- Reviewed communication between frontend and backend.
+
+**2. Backend Code Review**
+- Reviewed `server/models/Expense.js`.
+- Reviewed `server/Routes/expenseRoutes.js`.
+- Understood GET, POST, PUT, and DELETE operations.
+- Identified possible validation and error-handling improvements.
+
+**3. Frontend Code Review**
+- Reviewed `client/src/App.jsx`.
+- Understood React state management using `useState` and `useEffect`.
+- Reviewed API communication using `fetch()`.
+- Examined form validation, editing, deletion, and error handling.
+
+**4. Error Handling and Testing Review**
+- Reviewed frontend error-handling scenarios.
+- Prepared manual testing checklists for Create, Read, Update, and Delete operations.
+- Identified test cases for invalid inputs, backend connection failures, and unsuccessful API responses.
+- Explored how Chrome DevTools can be used to inspect network requests.
+
+### Independent Verification
+- Started the React frontend development server.
+- Started the Express backend server.
+- Verified the MongoDB Atlas connection.
+- Opened and checked the application in the browser.
+- Reviewed CodeZero's suggestions against the existing source code.
+
+### Outcome
+CodeZero helped me understand the project architecture, review existing implementation, identify possible improvements, and prepare testing scenarios.
+
+The four activities were analysis and review tasks. CodeZero did not directly modify project files during these activities.
